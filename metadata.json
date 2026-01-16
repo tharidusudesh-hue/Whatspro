@@ -1,0 +1,7 @@
+{
+  "name": "Copy of WhatsTools Pro",
+  "description": "An all-in-one productivity toolbox for WhatsApp featuring direct chat, text formatting, AI-powered message crafting, and stylized text generators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
